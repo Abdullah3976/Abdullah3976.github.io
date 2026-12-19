@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>عبدالله أمين — مطوّر تطبيقات</title>
+<meta name="description" content="عبدالله أمين، طالب بكلية الزراعة جامعة الأزهر فرع سادات، ومطوّر تطبيق AZHAR AGRI.">
+<link rel="icon" href="logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#0F2E22; --green-2:#16412F; --ivory:#F6F1E5; --ivory-2:#EFE8D8;
+  --gold:#C9A227; --ink:#14211B; --muted:#5B6B62;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--ivory);color:var(--ink);font-family:'Cairo',system-ui,sans-serif;line-height:1.8}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header.hero{background:linear-gradient(160deg,var(--green) 0%,var(--green-2) 100%);color:var(--ivory);padding:56px 0 72px;position:relative;overflow:hidden}
+header.hero::after{content:"";position:absolute;inset:auto -10% -40% -10%;height:220px;background:radial-gradient(ellipse at center,rgba(201,162,39,.22),transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:1fr 320px;gap:48px;align-items:center;position:relative;z-index:2}
+.eyebrow{color:var(--gold);font-weight:600;letter-spacing:.5px;font-size:14px;margin:0 0 12px}
+h1{font-size:44px;line-height:1.25;margin:0 0 14px;font-weight:800}
+.lead{font-size:18px;color:#DCE6DF;margin:0 0 28px;max-width:52ch}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 24px;border-radius:10px;text-decoration:none;font-weight:600;font-size:15px;transition:.2s}
+.btn-gold{background:var(--gold);color:#1B1508}
+.btn-ghost{border:1px solid rgba(246,241,229,.35);color:var(--ivory)}
+.portrait{position:relative}
+.portrait img{width:100%;border-radius:18px;display:block;box-shadow:0 24px 60px rgba(0,0,0,.35);object-fit:cover}
+.portrait .badge{position:absolute;bottom:-18px;left:-18px;background:var(--ivory);color:var(--green);border-radius:14px;padding:12px 16px;font-size:13px;font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.18);display:flex;align-items:center;gap:10px}
+.portrait .badge img{width:28px;height:28px;border-radius:8px;box-shadow:none}
+section{padding:72px 0}
+h2{font-size:30px;margin:0 0 8px;font-weight:800;color:var(--green)}
+.sub{color:var(--muted);margin:0 0 36px;font-size:16px}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:start}
+.about p{font-size:17px;margin:0 0 16px}
+.facts{background:#fff;border:1px solid var(--ivory-2);border-radius:16px;padding:24px}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px dashed var(--ivory-2);font-size:15px}
+.facts div:last-child{border:0}
+.facts span:first-child{color:var(--muted)}
+.facts span:last-child{font-weight:600}
+.project{background:var(--green);color:var(--ivory);border-radius:24px;padding:48px;margin-top:8px}
+.project h3{margin:0 0 10px;font-size:26px;color:#fff}
+.project p{color:#D7E2DA;margin:0 0 28px;max-width:60ch}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.stat{background:rgba(255,255,255,.06);border:1px solid rgba(201,162,39,.25);border-radius:14px;padding:18px}
+.stat b{display:block;font-size:26px;color:var(--gold);font-weight:800}
+.stat small{color:#C9D6CE;font-size:13px}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.chip{background:#fff;border:1px solid var(--ivory-2);border-radius:999px;padding:9px 18px;font-size:14px;font-weight:600;color:var(--green)}
+.contact{background:#fff;border:1px solid var(--ivory-2);border-radius:20px;padding:40px;text-align:center}
+.contact .links{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.contact .links a{padding:12px 22px;border-radius:10px;background:var(--green);color:var(--ivory);text-decoration:none;font-weight:600;font-size:15px}
+.contact .links a.alt{background:transparent;color:var(--green);border:1px solid var(--ivory-2)}
+footer{padding:32px 0 48px;text-align:center;color:var(--muted);font-size:13px}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .portrait{max-width:320px;margin:0 auto}
+  h1{font-size:32px}
+  .about{grid-template-columns:1fr;gap:28px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .project{padding:32px 24px}
+  section{padding:52px 0}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">كلية الزراعة · جامعة الأزهر · فرع سادات</p>
+      <h1>عبدالله أمين</h1>
+      <p class="lead">طالب بالفرقة الأولى، وباني تطبيق <strong>AZHAR AGRI</strong> — منصة تجمع شؤون الدراسة كلها في مكان واحد لطلاب الكلية.</p>
+      <div class="btns">
+        <a class="btn btn-gold" href="#project">شوف المشروع</a>
+        <a class="btn btn-ghost" href="#contact">تواصل معايا</a>
+      </div>
+    </div>
+    <div class="portrait">
+      <img src="portrait.jpg" alt="عبدالله أمين">
+      <div class="badge"><img src="logo.png" alt=""> AZHAR AGRI</div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <h2>نبذة عني</h2>
+    <p class="sub">مين أنا وإيه اللي بعمله.</p>
+    <div class="about">
+      <div>
+        <p>اسمي عبدالله أمين، طالب بالفرقة الأولى بكلية الزراعة — جامعة الأزهر، فرع سادات، العام الجامعي ٢٠٢٦/٢٠٢٧.</p>
+        <p>بدأت العمل على مشروع AZHAR AGRI في نوفمبر ٢٠٢٦، بعد ما لاحظت إن المحتوى الدراسي في الكلية متفرّق بين جروبات وملفات ومذكرات ورقية، والطالب بيضيّع وقت كبير يدوّر على حاجة المفروض تكون في مكان واحد.</p>
+        <p>اشتغلت على المشروع من أوله لآخره لوحدي: التصميم، والبرمجة، وقواعد البيانات، والأمان، والاختبار، والتوقيع والإصدار. وهدفي إن الأداة دي تفضل تخدم الكلية بعد سنين، مش تخلص بانتهاء يوم العرض.</p>
+      </div>
+      <div class="facts">
+        <div><span>الكلية</span><span>الزراعة — أزهر سادات</span></div>
+        <div><span>الفرقة</span><span>الأولى</span></div>
+        <div><span>العام الجامعي</span><span>٢٠٢٦ / ٢٠٢٧</span></div>
+        <div><span>بداية المشروع</span><span>نوفمبر ٢٠٢٦</span></div>
+        <div><span>التخصص</span><span>تطبيقات أندرويد</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="project">
+  <div class="wrap">
+    <div class="project">
+      <h3>AZHAR AGRI</h3>
+      <p>تطبيق أندرويد بواجهة عربية كاملة، بيجمع المحاضرات والملفات والجدول والامتحانات والمجموعات والمساعد الذكي والأدوات الزراعية في مكان واحد — والمحتوى بيتحدّث من الإدارة مباشرة من غير ما الطالب ينزّل نسخة جديدة.</p>
+      <div class="stats">
+        <div class="stat"><b>١١٬٧٦١</b><small>سطر كود</small></div>
+        <div class="stat"><b>١٨</b><small>خانة في الشاشة الرئيسية</small></div>
+        <div class="stat"><b>٥</b><small>أدوار مستخدمين</small></div>
+        <div class="stat"><b>١١</b><small>قسم علمي</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>اللي بشتغل بيه</h2>
+    <p class="sub">الأدوات اللي بنيت بيها المشروع.</p>
+    <div class="skills">
+      <span class="chip">Flutter</span>
+      <span class="chip">Dart</span>
+      <span class="chip">Firebase</span>
+      <span class="chip">Firestore</span>
+      <span class="chip">واجهات عربية RTL</span>
+      <span class="chip">تصميم UI/UX</span>
+      <span class="chip">قواعد الوصول والأمان</span>
+      <span class="chip">اختبار وتوقيع الإصدارات</span>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <h2>تواصل معايا</h2>
+      <p class="sub">لو حابب تسأل عن المشروع أو تشتغل معايا.</p>
+      <div class="links">
+        <a href="mailto:YOUR_EMAIL_HERE">الإيميل</a>
+        <a class="alt" href="https://github.com/Abdullah3976" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© ٢٠٢٦ عبدالله أمين — صُمم وبُني بواسطة صاحبه.</div>
+</footer>
+</body>
+</html>
